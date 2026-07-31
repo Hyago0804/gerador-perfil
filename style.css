@@ -1,0 +1,77 @@
+body {
+    background-color: wheat;
+
+}
+.titulo{
+
+    color: blue;
+    text-align: center;
+    margin: 2%;
+    padding: 20px;
+
+
+}
+
+.form {
+ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+.card {
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    color: white;
+    margin: 2%;
+    padding: 7px;
+    box-shadow: 5px 5px 15px white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+#botaoCriar{
+
+background-color: blue;
+color: white;
+border-radius: 20px;
+padding: 12px;
+transition: 0.3s;
+cursor: pointer;
+
+
+}
+#botaoCriar:hover{
+    transform: scale(1.04) ;
+}
+
+#BotaoReset{
+   
+    background-color: brown;
+    color: whitesmoke;
+    border-radius: 15px;
+    padding: 12px;
+    transition: 0.5s;
+    cursor:pointer;
+    
+}
+
+#BotaoReset:hover{
+    transform: scale(1.04) ;
+}
+.reset{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.fotoPerfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Crie seu perfil grátis</title>
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <h2 class="titulo">Crie seu perfil</h2>
+
+    <div class="form">
+
+        <label>Nome:</label>
+            <input
+            id="nomePerfil"
+            type="text"
+            oninput="mostrarNome()"
+>
+
+        <p id="nomeDigitado"></p>
+
+        <br><br>
+
+        <label>Idade:</label>
+        <input
+            id="idadePerfil"
+            type="number"
+            oninput="mostrarIdade()"
+        >
+
+        <p id="idadeDigitada"></p>
+
+        <br>
+
+        <label>Área:</label>
+
+    <select id="areaPerfil">
+
+        <option value="">Escolha uma área</option>
+        <option>Programação</option>
+        <option>Gastronomia</option>
+        <option>Mecanica</option>
+        <option>Design</option>
+
+    </select>
+
+        <br><br>
+
+        <button id="botaoCriar" onclick="criarPerfil()">
+            Criar perfil
+        </button>
+
+    </div>
+
+    <div id="resultado"></div>
+<div class="reset">
+    <button id="BotaoReset" onclick="resetarPagina()">
+        reset
+
+    </button>
+</div>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
