@@ -47,7 +47,7 @@ function mostrarNome() {
     let nome = document.getElementById("nomePerfil").value;
 
     document.getElementById("nomeDigitado").innerHTML =
-        "Olá, " + nome + " seja bem vindo(a)!";
+        "Olá, " + nome + " Seja bem-vindo(a)!";
 }
 
 
